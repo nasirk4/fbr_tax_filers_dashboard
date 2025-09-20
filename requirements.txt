@@ -1,0 +1,24 @@
+# Core Framework
+dash>=2.18.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0  # ASGI server with extras for HTTP/2, websockets
+
+# Visualization & Components
+plotly>=5.22.0
+dash-bootstrap-components>=1.6.0
+dash-bootstrap-templates>=1.1.0
+
+# Data Handling
+pandas>=2.0.0
+polars>=0.20.0  # Optional: For faster queries on large datasets
+
+# API & Async Tasks
+celery>=5.3.0
+redis>=5.0.0  # Broker/backend for Celery
+python-dotenv>=1.0.0  # Env var loading
+httpx>=0.27.0  # Async HTTP client (better than requests for FastAPI)
+
+# Testing & Dev Tools
+pytest>=7.4.0
+black>=23.0.0  # Code formatter
+pre-commit>=3.5.0  # Git hooks
